@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>About Me | Roshan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/about.css">
+  <link rel="stylesheet" href="CSS/education.css">
+</head>
+
+<body>
+
+  <!-- Navbar (copied from index.html) -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center text-white fw-bold" href="#">
+    <img src="Hero images/logo.jpeg" alt="Logo" class="logo-img">
+    <span class="ms-2" style="color: aliceblue;">Roshan Ahire</span>
+</a>
+      <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#nav">☰</button>
+      <div class="collapse navbar-collapse justify-content-end" id="nav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Hero Section -->
+ <section class="education-section py-5">
+  <div class="container text-center mb-4">
+    <h2 class="edu-title mb-5">My Education</h2>
+    <p class="edu-sub">During my engineering, I focused not only on academics but also actively participated
+       in sports and extracurricular activities. I was a regular member of my college cricket
+        and volleyball teams, which helped me develop strong teamwork, discipline and 
+        leadership skills. I am proud to have been part of the team that became inter-college
+         champions twice, an achievement that taught me the value of consistency and hard work. 
+         Along with sports, I also took part in various college activities and events, which improved my 
+         confidence, communication and overall personality. Balancing studies with sports and activities 
+         shaped me into a more dedicated, energetic and well-rounded individual.</p>
+  </div>
+
+  <div class="container">
+  <div class="row justify-content-center g-4">
+
+    <div class="col-md-4">
+      <div class="edu-card">
+        <h4>Dhole Patil College of Engineering, Pune</h4>
+        <p>Stream : Electronics and Telecommunication Engineering</p>
+        <span>2021 – 2025</span>
+        <p>Grade : 7 CGPA</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="edu-card">
+        <h4>Private High School & Jr. College</h4>
+        <p>Stream : Science</p>
+        <span>2019 – 2021</span>
+        <p>Percentage : 84%</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="edu-card">
+        <h4>Private High School</h4>
+        <p>Stream : General</p>
+        <span>2018 – 2019</span>
+        <p>Percentage : 75%</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+
+<section class="find-me py-4">
+  <div class="container">
+
+    <!-- Heading -->
+    <h2 class="text-center mb-4">You Can Find Me Here</h2>
+
+    <!-- Left Text + Right Icons -->
+    <div class="find-me-row">
+
+      <!-- Left Side Text -->
+      <div class="find-text">
+        <p>Connect with me on these platforms</p>
+      </div>
+
+      <!-- Right Side Icons -->
+      <div class="social-icons">
+
+        <a href="https://github.com/roshanahire22" target="_blank" class="social-btn github">
+          <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://in.linkedin.com/in/roshan-ahire-5890632b5" target="_blank" class="social-btn linkedin">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://wa.me/918265089522" target="_blank" class="social-btn whatsapp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p>&copy; 2026 Created by Roshan Ahire</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // navbar active link highlighting
+document.addEventListener("DOMContentLoaded", function() {
+  const currentPath = window.location.pathname;
+  const currentPage = currentPath.split('/').pop() || 'index.html';
+  
+  const navLinks = document.querySelectorAll('.navbar .nav-link');
+  
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    const linkHref = link.getAttribute('href');
+    if (linkHref === currentPage || (currentPage === 'index.html' && linkHref === '#')) {
+      link.classList.add('active');
+    }
+  });
+});
+  </script>
+</body>
+
+</html>
